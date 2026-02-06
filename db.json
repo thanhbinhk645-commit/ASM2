@@ -1,0 +1,19 @@
+{
+  "movies": [
+    {
+      "title": "Mưa Đỏ",
+      "poster": "https://example.com/mua-do.jpg ",
+      "duration": 120000,
+      "category": "Hành động  ",
+      "id": 1
+    },
+    {
+      "title": "ahiihi",
+      "poster": "binhf goon nef",
+      "duration": 125550,
+      "category": "shhddh",
+      "id": 2
+    }
+  ],
+  "users": []
+}
